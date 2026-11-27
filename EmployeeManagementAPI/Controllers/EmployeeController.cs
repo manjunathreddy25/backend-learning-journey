@@ -5,12 +5,14 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using EmployeeManagementAPI.DTOs;
+using Microsoft.AspNetCore.RateLimiting;
 
 namespace EmployeeManagementAPI.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
 [Authorize]
+[EnableRateLimiting("UserPolicy")]
 public class EmployeeController : ControllerBase
 {
 
@@ -27,8 +29,8 @@ public class EmployeeController : ControllerBase
 
 
     // GET: api/Employee   
-[HttpGet]
-public async Task<IActionResult> GetAllEmployees(
+    [HttpGet]
+    public async Task<IActionResult> GetAllEmployees(
     [FromQuery] int pageNumber = 1,
     [FromQuery] int pageSize = 5,
     [FromQuery] string? search = null,
@@ -114,6 +116,7 @@ public async Task<IActionResult> GetAllEmployees(
 
     // GET: api/Employee/5
     [HttpGet("{id:int}")]
+
     public async Task<IActionResult> GetEmployeeById(int id)
     {
         var employee = await _context.Employees
@@ -135,6 +138,7 @@ public async Task<IActionResult> GetAllEmployees(
 
     [HttpPost]
     [Authorize(Roles = "Admin")]
+    [EnableRateLimiting("UserPolicy")]
     public async Task<IActionResult> CreateEmployee(
         CreateEmployeeRequest request)
     {

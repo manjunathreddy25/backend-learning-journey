@@ -51,6 +51,9 @@ namespace EmployeeManagementApi_2.Migrations
                         .IsRequired()
                         .HasColumnType("longtext");
 
+                    b.Property<string>("ProfileImagePath")
+                        .HasColumnType("longtext");
+
                     b.Property<decimal>("Salary")
                         .HasColumnType("decimal(65,30)");
 

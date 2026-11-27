@@ -121,4 +121,23 @@ public class EmployeeRepository : IEmployeeRepository
 
         command.Parameters.Add(parameter);
     }
+    // Profile image Path
+    public async Task<bool> UpdateProfileImageAsync(
+    int employeeId,
+    string imagePath)
+    {
+        var employee = await _context.Employees
+            .FindAsync(employeeId);
+
+        if (employee == null)
+        {
+            return false;
+        }
+
+        employee.ProfileImagePath = imagePath;
+
+        await _context.SaveChangesAsync();
+
+        return true;
+    }
 }

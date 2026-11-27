@@ -15,4 +15,5 @@ public interface IEmployeeRepository
     Task<bool> UpdateAsync(Employee employee);
 
     Task<bool> DeleteAsync(int id);
+    Task<bool> UpdateProfileImageAsync(int employeeId, string imagePath);
 }

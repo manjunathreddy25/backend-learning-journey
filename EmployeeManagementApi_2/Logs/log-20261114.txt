@@ -1,0 +1,14 @@
+2026-11-14 12:46:59.331 +05:30 [INF] Email Background Service started.
+2026-11-14 12:47:00.379 +05:30 [INF] Now listening on: https://localhost:7120
+2026-11-14 12:47:00.391 +05:30 [INF] Now listening on: http://localhost:5123
+2026-11-14 12:47:01.493 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-11-14 12:47:01.498 +05:30 [INF] Hosting environment: Development
+2026-11-14 12:47:01.502 +05:30 [INF] Content root path: C:\c_sharp\EmployeeManagementApi_2
+2026-11-14 12:47:20.232 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2026-11-14 12:47:24.763 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 4581.9638ms
+2026-11-14 12:47:25.004 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-14 12:47:25.039 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 14951 application/javascript; charset=utf-8 34.4854ms
+2026-11-14 12:47:25.061 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2026-11-14 12:47:26.894 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 1833.4275ms
+2026-11-14 12:47:27.336 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2026-11-14 12:47:27.532 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 195.9232ms

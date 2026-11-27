@@ -5,8 +5,6 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
-using JWTAuthenticationAPI.Services;
-
 
 var builder = WebApplication.CreateBuilder(args);
 // db context
@@ -36,8 +34,6 @@ var secretKey = jwtSettings["SecretKey"]!;
 var fingerprint = Convert.ToHexString(
     System.Security.Cryptography.SHA256.HashData(
         Encoding.UTF8.GetBytes(secretKey)));
-
-Console.WriteLine($"VALIDATION KEY FINGERPRINT: {fingerprint}");
 
 builder.Services
     .AddAuthentication(options =>
